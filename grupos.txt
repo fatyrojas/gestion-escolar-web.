@@ -1,0 +1,2 @@
+Modulo de grupos.
+Permite administrar grupos escolares.
